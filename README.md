@@ -19,8 +19,8 @@
 
 - Final Year BCA Student
 -  Frontend Developer passionate about creating modern web experiences
--  Founder of <a href="https://github.com/TheWhaleDev-io">THE WHALE DEV</a>
-  -  Currently exploring React, AI Integration, and Full-Stack Development
+-  Founder of THE WHALE DEV
+-  Currently exploring React, AI Integration, and Full-Stack Development
 -  Focused on building scalable, user-friendly web applications
 -  Bengaluru, India
 
@@ -66,14 +66,6 @@ AI-powered conversational assistant designed for businesses and customer engagem
 ---
 
 # GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Helvin08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Helvin08&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 <div align="center">
 
@@ -131,9 +123,12 @@ AI-powered conversational assistant designed for businesses and customer engagem
 <div align="center">
 
 <h1>
-  <a href="https://github.com/TheWhaleDev-io">THE WHALE DEV</a>
+  THE WHALE DEV
+  <a href="https://github.com/TheWhaleDev-io">
+<img src="https://img.shields.io/badge/Company_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </h1>
  "Turning Ideas Into Reality"
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=150&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:F97316&height=150&section=footer"/>
