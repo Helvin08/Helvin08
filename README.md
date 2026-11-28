@@ -19,7 +19,7 @@
 
 - Final Year BCA Student
 -  Frontend Developer passionate about creating modern web experiences
--  Founder of THE WHALE DEV
+-  Founder of OCTYRA  ONE
 -  Currently exploring React, AI Integration, and Full-Stack Development
 -  Focused on building scalable, user-friendly web applications
 -  Bengaluru, India
@@ -123,8 +123,8 @@ AI-powered conversational assistant designed for businesses and customer engagem
 <div align="center">
 
 <h1>
-  THE WHALE DEV
-  <a href="https://github.com/TheWhaleDev-io">
+  OCTYRA ONE
+  <a href="https://github.com/octyraone">
 <img src="https://img.shields.io/badge/Company_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </h1>
