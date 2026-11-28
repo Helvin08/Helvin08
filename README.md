@@ -91,7 +91,7 @@ AI-powered conversational assistant designed for businesses and customer engagem
 - AI-powered solutions
 - Frontend architecture
 - User Experience (UX) design
-- Startup development through **The Whale Dev**
+- Startup development through **OCTYRA ONE**
 
 ---
 
