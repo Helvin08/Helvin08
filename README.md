@@ -5,6 +5,7 @@
 <img src="./assets/frontend.svg" width="100%" alt="Frontend: HTML, CSS, Tailwind CSS, JavaScript, React"/>
 <img src="./assets/backend.svg" width="100%" alt="Backend and database: Firebase, Supabase, Python"/>
 <img src="./assets/tools.svg" width="100%" alt="Tools: Git, GitHub, Vercel, VS Code, Figma, Antigravity"/>
+<img src="./assets/focus.svg" width="100%" alt="Current focus: modern web apps, AI, frontend architecture, UI/UX and OCTYRA ONE"/>
 
 ## Featured projects
 
