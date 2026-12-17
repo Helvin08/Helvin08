@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img">
+<title>Current focus - Sahaya Helvin</title>
+<rect width="1200" height="230" fill="#FFEFD6"/>
+<rect x="14" y="14" width="1172" height="202" fill="#FFF8EA" stroke="#111111" stroke-width="4"/>
+<rect x="14" y="14" width="220" height="202" fill="#D0F0C8" stroke="#111111" stroke-width="4"/>
+<text x="38" y="67" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="#111111">05</text>
+<text x="38" y="108" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="900" fill="#111111">CURRENT</text>
+<text x="38" y="137" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="900" fill="#111111">FOCUS</text>
+<text x="270" y="62" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="900" fill="#111111">WHAT I'M EXPLORING</text>
+<text x="270" y="105" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#333333">Modern web applications  ·  AI-powered solutions  ·  Frontend architecture</text>
+<text x="270" y="139" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#333333">UI/UX design  ·  Building useful digital products with OCTYRA ONE</text>
+<rect x="270" y="163" width="285" height="34" fill="#FFE13B" stroke="#111111" stroke-width="2"/>
+<text x="285" y="186" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#111111">LEARN  /  BUILD  /  IMPROVE</text>
+</svg>
